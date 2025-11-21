@@ -6,30 +6,45 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9505FF832ED00CDA003F9605 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FF792ED00CDA003F9605 /* AppDelegate.swift */; };
+		9505FF842ED00CDA003F9605 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FF802ED00CDA003F9605 /* SceneDelegate.swift */; };
+		9505FF862ED00CDA003F9605 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9505FF7A2ED00CDA003F9605 /* Assets.xcassets */; };
+		9505FF8C2ED00D30003F9605 /* EndPoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FF8B2ED00D30003F9605 /* EndPoints.swift */; };
+		9505FF8F2ED00D4D003F9605 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FF8E2ED00D4D003F9605 /* NetworkService.swift */; };
+		9505FF922ED00D6D003F9605 /* UIImageView+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FF912ED00D66003F9605 /* UIImageView+Extension.swift */; };
+		9505FF952ED00D83003F9605 /* CacheManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FF942ED00D83003F9605 /* CacheManager.swift */; };
+		9505FF972ED00D8E003F9605 /* FavoritesManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FF962ED00D8E003F9605 /* FavoritesManager.swift */; };
+		9505FF9A2ED00DA7003F9605 /* MoviesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FF992ED00DA7003F9605 /* MoviesViewModel.swift */; };
+		9505FF9C2ED00DBB003F9605 /* MovieDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FF9B2ED00DBB003F9605 /* MovieDetailViewModel.swift */; };
+		9505FFA02ED00DE2003F9605 /* MovieCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FF9F2ED00DE2003F9605 /* MovieCell.swift */; };
+		9505FFA32ED00E04003F9605 /* MoviesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FFA22ED00E04003F9605 /* MoviesViewController.swift */; };
+		9505FFA62ED00E21003F9605 /* MovieDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FFA52ED00E21003F9605 /* MovieDetailViewController.swift */; };
+		9505FFA92ED00E3F003F9605 /* MovieListResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FFA82ED00E3F003F9605 /* MovieListResponse.swift */; };
+		9505FFAB2ED00E52003F9605 /* MovieDetailResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FFAA2ED00E52003F9605 /* MovieDetailResponse.swift */; };
+		9505FFAD2ED00E5A003F9605 /* TrailerResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9505FFAC2ED00E5A003F9605 /* TrailerResponse.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		9505FF612ED00CD0003F9605 /* MovieApp(TMDb).app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MovieApp(TMDb).app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9505FF792ED00CDA003F9605 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		9505FF7A2ED00CDA003F9605 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9505FF7B2ED00CDA003F9605 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9505FF802ED00CDA003F9605 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		9505FF8B2ED00D30003F9605 /* EndPoints.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndPoints.swift; sourceTree = "<group>"; };
+		9505FF8E2ED00D4D003F9605 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		9505FF912ED00D66003F9605 /* UIImageView+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIImageView+Extension.swift"; sourceTree = "<group>"; };
+		9505FF942ED00D83003F9605 /* CacheManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CacheManager.swift; sourceTree = "<group>"; };
+		9505FF962ED00D8E003F9605 /* FavoritesManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesManager.swift; sourceTree = "<group>"; };
+		9505FF992ED00DA7003F9605 /* MoviesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesViewModel.swift; sourceTree = "<group>"; };
+		9505FF9B2ED00DBB003F9605 /* MovieDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailViewModel.swift; sourceTree = "<group>"; };
+		9505FF9F2ED00DE2003F9605 /* MovieCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieCell.swift; sourceTree = "<group>"; };
+		9505FFA22ED00E04003F9605 /* MoviesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesViewController.swift; sourceTree = "<group>"; };
+		9505FFA52ED00E21003F9605 /* MovieDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailViewController.swift; sourceTree = "<group>"; };
+		9505FFA82ED00E3F003F9605 /* MovieListResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieListResponse.swift; sourceTree = "<group>"; };
+		9505FFAA2ED00E52003F9605 /* MovieDetailResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailResponse.swift; sourceTree = "<group>"; };
+		9505FFAC2ED00E5A003F9605 /* TrailerResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailerResponse.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		9505FF732ED00CD3003F9605 /* Exceptions for "MovieApp(TMDb)" folder in "MovieApp(TMDb)" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 9505FF602ED00CD0003F9605 /* MovieApp(TMDb) */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		9505FF632ED00CD0003F9605 /* MovieApp(TMDb) */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				9505FF732ED00CD3003F9605 /* Exceptions for "MovieApp(TMDb)" folder in "MovieApp(TMDb)" target */,
-			);
-			path = "MovieApp(TMDb)";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		9505FF5E2ED00CD0003F9605 /* Frameworks */ = {
@@ -45,7 +60,7 @@
 		9505FF582ED00CD0003F9605 = {
 			isa = PBXGroup;
 			children = (
-				9505FF632ED00CD0003F9605 /* MovieApp(TMDb) */,
+				9505FF822ED00CDA003F9605 /* MovieApp(TMDb) */,
 				9505FF622ED00CD0003F9605 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -56,6 +71,118 @@
 				9505FF612ED00CD0003F9605 /* MovieApp(TMDb).app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		9505FF822ED00CDA003F9605 /* MovieApp(TMDb) */ = {
+			isa = PBXGroup;
+			children = (
+				9568DDC22ED00F4D00D43BB7 /* AppFiles */,
+				9505FFA72ED00E3A003F9605 /* Models */,
+				9505FF9D2ED00DD7003F9605 /* Views */,
+				9505FF982ED00DA2003F9605 /* ViewModel */,
+				9505FF932ED00D7F003F9605 /* Managers */,
+				9505FF902ED00D5D003F9605 /* Extensions */,
+				9505FF8D2ED00D46003F9605 /* NetworkService */,
+				9505FF8A2ED00D27003F9605 /* Endpoints */,
+				9505FF7A2ED00CDA003F9605 /* Assets.xcassets */,
+				9505FF7B2ED00CDA003F9605 /* Info.plist */,
+			);
+			path = "MovieApp(TMDb)";
+			sourceTree = "<group>";
+		};
+		9505FF8A2ED00D27003F9605 /* Endpoints */ = {
+			isa = PBXGroup;
+			children = (
+				9505FF8B2ED00D30003F9605 /* EndPoints.swift */,
+			);
+			path = Endpoints;
+			sourceTree = "<group>";
+		};
+		9505FF8D2ED00D46003F9605 /* NetworkService */ = {
+			isa = PBXGroup;
+			children = (
+				9505FF8E2ED00D4D003F9605 /* NetworkService.swift */,
+			);
+			path = NetworkService;
+			sourceTree = "<group>";
+		};
+		9505FF902ED00D5D003F9605 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				9505FF912ED00D66003F9605 /* UIImageView+Extension.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		9505FF932ED00D7F003F9605 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				9505FF962ED00D8E003F9605 /* FavoritesManager.swift */,
+				9505FF942ED00D83003F9605 /* CacheManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		9505FF982ED00DA2003F9605 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				9505FF9B2ED00DBB003F9605 /* MovieDetailViewModel.swift */,
+				9505FF992ED00DA7003F9605 /* MoviesViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		9505FF9D2ED00DD7003F9605 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9505FFA42ED00E17003F9605 /* MovieDetailViewController */,
+				9505FFA12ED00DFA003F9605 /* MoviesListViewController */,
+				9505FF9E2ED00DDC003F9605 /* TableViewCell */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9505FF9E2ED00DDC003F9605 /* TableViewCell */ = {
+			isa = PBXGroup;
+			children = (
+				9505FF9F2ED00DE2003F9605 /* MovieCell.swift */,
+			);
+			path = TableViewCell;
+			sourceTree = "<group>";
+		};
+		9505FFA12ED00DFA003F9605 /* MoviesListViewController */ = {
+			isa = PBXGroup;
+			children = (
+				9505FFA22ED00E04003F9605 /* MoviesViewController.swift */,
+			);
+			path = MoviesListViewController;
+			sourceTree = "<group>";
+		};
+		9505FFA42ED00E17003F9605 /* MovieDetailViewController */ = {
+			isa = PBXGroup;
+			children = (
+				9505FFA52ED00E21003F9605 /* MovieDetailViewController.swift */,
+			);
+			path = MovieDetailViewController;
+			sourceTree = "<group>";
+		};
+		9505FFA72ED00E3A003F9605 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9505FFAC2ED00E5A003F9605 /* TrailerResponse.swift */,
+				9505FFAA2ED00E52003F9605 /* MovieDetailResponse.swift */,
+				9505FFA82ED00E3F003F9605 /* MovieListResponse.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9568DDC22ED00F4D00D43BB7 /* AppFiles */ = {
+			isa = PBXGroup;
+			children = (
+				9505FF792ED00CDA003F9605 /* AppDelegate.swift */,
+				9505FF802ED00CDA003F9605 /* SceneDelegate.swift */,
+			);
+			path = AppFiles;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -72,9 +199,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				9505FF632ED00CD0003F9605 /* MovieApp(TMDb) */,
 			);
 			name = "MovieApp(TMDb)";
 			packageProductDependencies = (
@@ -122,6 +246,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9505FF862ED00CDA003F9605 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,6 +257,21 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9505FFA32ED00E04003F9605 /* MoviesViewController.swift in Sources */,
+				9505FF922ED00D6D003F9605 /* UIImageView+Extension.swift in Sources */,
+				9505FF832ED00CDA003F9605 /* AppDelegate.swift in Sources */,
+				9505FFA92ED00E3F003F9605 /* MovieListResponse.swift in Sources */,
+				9505FF9A2ED00DA7003F9605 /* MoviesViewModel.swift in Sources */,
+				9505FFA62ED00E21003F9605 /* MovieDetailViewController.swift in Sources */,
+				9505FFAD2ED00E5A003F9605 /* TrailerResponse.swift in Sources */,
+				9505FF8C2ED00D30003F9605 /* EndPoints.swift in Sources */,
+				9505FF972ED00D8E003F9605 /* FavoritesManager.swift in Sources */,
+				9505FFAB2ED00E52003F9605 /* MovieDetailResponse.swift in Sources */,
+				9505FF8F2ED00D4D003F9605 /* NetworkService.swift in Sources */,
+				9505FF952ED00D83003F9605 /* CacheManager.swift in Sources */,
+				9505FF842ED00CDA003F9605 /* SceneDelegate.swift in Sources */,
+				9505FF9C2ED00DBB003F9605 /* MovieDetailViewModel.swift in Sources */,
+				9505FFA02ED00DE2003F9605 /* MovieCell.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -150,9 +290,8 @@
 				INFOPLIST_FILE = "MovieApp(TMDb)/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -182,9 +321,8 @@
 				INFOPLIST_FILE = "MovieApp(TMDb)/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
